@@ -29,6 +29,10 @@ W7_4=https://github.com/hoomanehedayati/w7_4.git
 
 W7_5=https://github.com/hoomanehedayati/w7_4.git
 
+w8_5= https://github.com/hoomanehedayati/W8_5.git
+
+w8_6=https://github.com/hoomanehedayati/W8_6.git
+
 W9_5=https://github.com/hoomanehedayati/W9_T5.git
 
 W9_6=https://github.com/hoomanehedayati/W9_T6.git
